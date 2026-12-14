@@ -1,12 +1,20 @@
 {
   "schemaVersion": 1,
-  "version": "26.3.9",
+  "version": "26.3.10",
   "minecraftVersion": "26.3",
   "releaseDate": "2026-12-14",
   "feedUrl": "https://raw.githubusercontent.com/xreamm1/webcraft/main/webcraft-version.json",
   "downloadUrl": "https://github.com/xreamm1/webcraft",
   "offlineHtmlUrl": "",
   "releases": [
+    {
+      "version": "26.3.10",
+      "date": "2026-12-14",
+      "changes": [
+        "Added automatic browser installation from hosted game files",
+        "Removed local folder selection from first launch"
+      ]
+    },
     {
       "version": "26.3.9",
       "date": "2026-12-14",

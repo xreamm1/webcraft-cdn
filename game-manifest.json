@@ -1,5 +1,5 @@
 {
-  "version": "26.3.9",
+  "version": "26.3.10",
   "baseUrl": "https://xreamm1.github.io/webcraft-cdn/game/",
   "files": {
     "assets/minecraft/sounds.json": {
@@ -43,20 +43,8 @@
       "sha256": "a02940d2a3d742f545e207bac8a59f3356dd018005e2fe52c89408b166eee683"
     },
     "index.html": {
-      "bytes": 58197,
-      "sha256": "ae6004cd6833344331bc1d2abc3ea26638455411bf54d48306e3b4707f00c44f"
-    },
-    "index.html.br": {
-      "bytes": 16570,
-      "sha256": "d0eeb46ea7947c12a9b88d395b8aff603940d168942b8b920d148ced3a9ca330"
-    },
-    "index.html.gz": {
-      "bytes": 17291,
-      "sha256": "3d4ce27fa1b9477e110636ffc09fccd2c86c35fe3d2f034790f3cc032d4d8006"
-    },
-    "index.html.zst": {
-      "bytes": 16596,
-      "sha256": "a75743f939ead3e03cbbddbca96a30ea59df1951b88e23feef2b268f630047ea"
+      "bytes": 58198,
+      "sha256": "a9b841fb73a14175b88e1ea248750e83494edd4f2fe820cb0bd612c09d399487"
     },
     "lang_index.json": {
       "bytes": 21219,
@@ -20823,20 +20811,8 @@
       "sha256": "a7e8b7780851a551152fc92b388845b1ecaf059a40d7c74c88256fb24343432a"
     },
     "webcraft-version.json": {
-      "bytes": 3021,
-      "sha256": "ab25e53f7a01fea10cc4224de6d102283072b5ae8ea5a39c942e7ff0dec89b58"
-    },
-    "webcraft-version.json.br": {
-      "bytes": 945,
-      "sha256": "ca5524d99a5bdbf76d9a9b5735531f3186780d41564f2c9be0be57981c5e78fe"
-    },
-    "webcraft-version.json.gz": {
-      "bytes": 1064,
-      "sha256": "73319c8e3cd2b531d430f9abfabce814314c4933528afc2a853b9202b9dbe212"
-    },
-    "webcraft-version.json.zst": {
-      "bytes": 1052,
-      "sha256": "96e8ac968d17595caee9d10b391c82c5b72e615b41f3a9bf32bcb352c19b1b2c"
+      "bytes": 3248,
+      "sha256": "0ebb4f3f8992ce60ed2bf06a941dd91863d892bf69d39e06dcf04acd3293a755"
     }
   }
 }
