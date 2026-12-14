@@ -1,0 +1,30 @@
+{
+  "version": "26.3.9",
+  "source": "https://github.com/xreamm1/webcraft/commit/9f003a193f36e7a32a38a0606d868f3ea9f8108c",
+  "files": {
+    "load.css": {
+      "bytes": 11829,
+      "sha256": "f00e033acf490ad1ed81a17ded966684f3672047fbdf2e6910c9562a9426ddab"
+    },
+    "progress.js": {
+      "bytes": 3030,
+      "sha256": "4f7c84e238e2834d116edd1a3043923975a04aeeda40ee80c3c0992fe84d7c91"
+    },
+    "launcher.js": {
+      "bytes": 5978,
+      "sha256": "1ade5406e95b4df086242c21f342eb58eb8900b026ce562e4ea6231214bbda8f"
+    },
+    "sw.js": {
+      "bytes": 2133,
+      "sha256": "cbcd7601d00d1589b7f9e00a49ac50929942db693c6ceba3b1c28d5518b95439"
+    },
+    "LICENSE": {
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "NOTICE": {
+      "bytes": 6322,
+      "sha256": "96e0d67e4d1bf49c23a5ded4d415684f7d262617967643466843ff6cfaf4f3ff"
+    }
+  }
+}
