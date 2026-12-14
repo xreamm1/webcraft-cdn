@@ -1,13 +1,9 @@
 # WebCraft CDN
 
-[Launcher](https://xreamm1.github.io/webcraft/) ? [Source](https://github.com/xreamm1/webcraft) ? [Versioned manifest](https://cdn.jsdelivr.net/gh/xreamm1/webcraft-cdn@v26.3.9/manifest.json)
+[Play WebCraft](https://xreamm1.github.io/webcraft-cdn/game/)
 
-This repository mirrors the public WebCraft launcher files for jsDelivr. The manifest lists the source commit, byte counts and SHA-256 digests.
+The `game/` directory contains the supplied WebCraft 26.3.9 browser build, including the WebAssembly client, textures and sound objects. GitHub Pages serves the complete build. jsDelivr is reserved for the existing versioned launcher because the full game exceeds its size limits.
 
-- [Loading styles](https://cdn.jsdelivr.net/gh/xreamm1/webcraft-cdn@v26.3.9/load.css)
-- [Progress and log](https://cdn.jsdelivr.net/gh/xreamm1/webcraft-cdn@v26.3.9/progress.js)
-- [Launcher](https://cdn.jsdelivr.net/gh/xreamm1/webcraft-cdn@v26.3.9/launcher.js)
+`game-manifest.json` records every game file with its byte count and SHA-256 digest. `manifest.json` retains the launcher manifest. Built-in private relay credentials are excluded; configure a relay in the game when needed. Personal worlds and account data are not included.
 
-Use the matching HTML from the source project. Serve sw.js from the launcher origin in the same directory as the page. The Pages build embeds its startup scripts and styles directly. This mirror contains no game client, worlds, textures, sounds or relay credentials.
-
-Based on WebCraft by chiikabu, with launcher changes by xreamm1. See LICENSE and NOTICE.
+The Java client JAR and PrismLauncher assets are not needed separately: the supplied browser build contains its prepared assets. Project code notices are in LICENSE and NOTICE; those licenses do not relicense third-party game content.

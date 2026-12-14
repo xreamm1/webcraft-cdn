@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "version": "26.3.9",
+  "minecraftVersion": "26.3",
+  "releaseDate": "2026-12-14",
+  "feedUrl": "https://raw.githubusercontent.com/xreamm1/webcraft/main/webcraft-version.json",
+  "downloadUrl": "https://github.com/xreamm1/webcraft",
+  "offlineHtmlUrl": "",
+  "releases": [
+    {
+      "version": "26.3.9",
+      "date": "2026-12-14",
+      "changes": [
+        "Switched startup, setup and loading logs to English",
+        "Bundled launcher scripts and styles into the first page response",
+        "Added a direct link to the local game during startup"
+      ]
+    },
+    {
+      "version": "26.3.8",
+      "date": "2026-12-14",
+      "changes": [
+        "Started stored browser games automatically on the Pages home page",
+        "Detected the local WebCraft server when browser storage is empty",
+        "Moved manual import and updates to the setup page"
+      ]
+    },
+    {
+      "version": "26.3.7",
+      "date": "2026-12-13",
+      "changes": [
+        "Added a timestamped log for resource imports and engine startup"
+      ]
+    },
+    {
+      "version": "26.3.6",
+      "date": "2026-12-13",
+      "changes": [
+        "Linked the title screen to the xreamm1 GitHub profile",
+        "Bundled the sound manifest for browsers using local imports",
+        "Cached the launcher for repeat visits during network failures"
+      ]
+    },
+    {
+      "version": "26.3.5",
+      "date": "2026-12-13",
+      "changes": [
+        "Displayed progress for each resource group during local import",
+        "Tracked startup tasks independently on the game loading screen",
+        "Added a compact layout for narrow screens"
+      ]
+    },
+    {
+      "version": "26.3.4",
+      "date": "2026-12-13",
+      "changes": [
+        "Removed the loading icon from the import and engine screens"
+      ]
+    },
+    {
+      "version": "26.3.3",
+      "date": "2026-12-13",
+      "changes": [
+        "Replaced the loading mascot with a grass block"
+      ]
+    },
+    {
+      "version": "26.3.2",
+      "date": "2026-12-13",
+      "changes": [
+        "Added a local site folder importer for GitHub Pages",
+        "Displayed engine startup progress with a compact pixel animation",
+        "Kept imported game files in browser storage across reloads"
+      ]
+    },
+    {
+      "version": "26.3.1",
+      "date": "2026-11-30",
+      "changes": [
+        "Added full Fabric Mixin 0.8.7 and MixinExtras 0.5.0 support (6,828/6,828 mixins attached across 134 mods)",
+        "Fixed in-game subtitles in both online and offline HTML builds",
+        "Optimized WebGPU and WebGL2 rendering with triple-buffered rings, indirect draws, and reduced GC churn",
+        "Accelerated chunk generation, meshing, and biome lookups with WASM SIMD and zero-allocation hot paths",
+        "Reduced startup time and RAM by deferring models, renderers, particles, and offline structures past the title screen",
+        "Added auto-update checker with changelog modal and main menu update button"
+      ]
+    }
+  ]
+}
